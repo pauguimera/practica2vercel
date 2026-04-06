@@ -39,7 +39,6 @@ const citySelect = document.getElementById('citySelect');
 const summaryCard = document.getElementById('summaryCard');
 const weatherWidget = document.getElementById('weatherWidget');
 const currencyWidget = document.getElementById('currencyWidget');
-const messageWidget = document.getElementById('messageWidget');
 const convertBtn = document.getElementById('convertBtn');
 const amountInput = document.getElementById('amount');
 const conversionResult = document.getElementById('conversionResult');
@@ -48,7 +47,6 @@ function showCards() {
   summaryCard.classList.remove('hidden');
   weatherWidget.classList.remove('hidden');
   currencyWidget.classList.remove('hidden');
-  messageWidget.classList.remove('hidden');
 }
 
 function updateSummary(city, temp) {
@@ -68,17 +66,7 @@ function getRainLabel(rain) {
   }
 }
 
-function getMessage(cityName, temp, rain) {
-  if (temp >= 20 && rain <= 20) {
-    return 'Bon temps per passejar per ' + cityName + '.';
-  } else if (temp < 10) {
-    return 'Porta jaqueta, fa fred a ' + cityName + '.';
-  } else if (rain > 50) {
-    return 'Porta paraigua, probable pluja a ' + cityName + '.';
-  } else {
-    return 'Bon viatge a ' + cityName + '!';
-  }
-}
+
 
 async function fetchWeather(lat, lon) {
   const response = await fetch(
@@ -117,8 +105,6 @@ citySelect.addEventListener('change', async function() {
 
   document.getElementById('weatherTemp').textContent = temp + 'C';
   document.getElementById('rainProbability').textContent = getRainLabel(rain);
-  document.getElementById('travelMessage').textContent = getMessage(city.name, temp, rain);
-
   showCards();
 });
 
