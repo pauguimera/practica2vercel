@@ -131,10 +131,7 @@ body {
 }
 
 
-.message {
-  border-left: 4px solid #34a853;
-  font-style: italic;
-}
+
 
 
 @media (min-width: 600px) {
