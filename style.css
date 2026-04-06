@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  min-height: 100vh;
+}
+.hidden {
+  display: none;
+}
+.header {
+  background-color: #1a73e8;
+  color: white;
+  text-align: center;
+  padding: 1.2rem 1rem;
+}
+
+
+.header h1 {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+
+.selector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+}
+
+
+.selector label {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+
+.selector select {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+
+.cards-grid {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+}
+
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  width: auto;
+}
+
+
+.card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+  color: #1a73e8;
+  border-bottom: 2px solid #e8f0fe;
+  padding-bottom: 0.5rem;
+}
+
+
+.card p {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+
+.summary {
+  border-left: 4px solid #1a73e8;
+}
+
+
+.weather {
+  border-left: 4px solid #fbbc04;
+}
+.currency input {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+}
+
+
+.currency button {
+  width: 100%;
+  padding: 0.7rem;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+
+.currency button:hover {
+  background-color: #1558b0;
+}
+
+
+#conversionResult {
+  margin-top: 0.8rem;
+  font-weight: bold;
+  color: #1a73e8;
+}
+
+
+.message {
+  border-left: 4px solid #34a853;
+  font-style: italic;
+}
+
+
+@media (min-width: 600px) {
+  .selector {
+    flex-direction: row;
+    align-items: center;
+    padding: 1.5rem 2rem;
+  }
+
+
+  .selector select {
+    max-width: 300px;
+    width: auto;
+  }
+
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding: 0 1rem;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .header h1 {
+    font-size: 2.2rem;
+  }
+
+
+  .cards-grid {
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+  }
+
+
+  .card {
+    margin: 1rem;
+    padding: 2rem;
+  }
+}
+

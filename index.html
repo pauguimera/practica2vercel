@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 2</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Travel Dashboard</h1>
+    </header>
+    <section class="selector">
+        <label for="citySelect"> Selecciona una ciutat: </label>
+        <select id="citySelect">
+            <option value=""> Escull una ciutat </option>
+            <option value="barcelona">Barcelona</option>
+            <option value="london">London</option>
+            <option value="paris">Paris</option>
+            <option value="newyork">New York</option>
+            <option value="tokyo">Tokyo</option>
+        </select>
+    </section>
+    <div class="cards-grid">
+    <section class="card summary hidden" id="summaryCard">
+    <h2>Resum de la destinació</h2>
+    <p><strong>Ciutat:</strong> <span id="cityName">-</span></p>
+    <p><strong>País:</strong> <span id="countryName">-</span></p>
+    <p><strong>Temperatura:</strong> <span id="temperature">-</span></p>
+    <p><strong>Moneda:</strong> <span id="currency">-</span></p>
+    </section>
+
+
+    <section class="card weather hidden" id="weatherWidget">
+        <h2>Temps</h2>
+      <p><strong>Temperatura actual:</strong> <span id="weatherTemp"></span></p>
+      <p><strong>Pluja:</strong> <span id="rainProbability"></span></p>
+    </section>
+
+
+    <section class="card currency hidden" id="currencyWidget">
+      <h2> Conversió de moneda</h2>
+      <input type="number" id="amount" placeholder="Introdueix euros" />
+      <button id="convertBtn">Convertir</button>
+      <p id="conversionResult">Resultat:</p>
+    </section>
+
+
+    <section class="card message hidden" id="messageWidget">
+      <h2></h2>
+      <p id="travelMessage">Selecciona una ciutat per veure recomanacions.</p>
+    </section>
+    </div>
+   
+   
+    <script src="main.js"></script>
+</body>
+</html>
